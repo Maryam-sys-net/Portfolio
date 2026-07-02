@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adekeye Maryam — Product Designer & Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAV -->
+   <nav>
+        <div class="nav-logo">AM<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#landing-pages">Landing Pages</a></li>
+            <li><a href="#live-design">Live</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="Maryam-CV.pdf" target="_blank" class="nav-cv">View CV</a>
+            <a href="#contact" class="nav-cta">Contact me</a>
+        </div>
+        <button class="menu-btn" onclick="openMobileNav()">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+        <button class="mobile-close" onclick="closeMobileNav()">✕</button>
+        <a href="#work" onclick="closeMobileNav()">Work</a>
+        <a href="#landing-pages" onclick="closeMobileNav()">Landing Pages</a>
+        <a href="#live-design" onclick="closeMobileNav()">Live Designs</a>
+        <a href="#about" onclick="closeMobileNav()">About</a>
+        <a href="#contact" onclick="closeMobileNav()">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-left">
+                <div class="hero-badge">Available for projects</div>
+                <h1 class="hero-name">Adekeye<br><em>Maryam</em></h1>
+                <p class="hero-title">Product Designer · Frontend Developer</p>
+                <p class="hero-bio">I turn complex product ideas into clean, functional and memorable digital experiences. Interfaces that look great, work perfectly and keep users coming back.</p>
+                <div class="hero-tags">
+                    <span class="tag">Prototyping</span>
+                    <span class="tag">Wireframing</span>
+                    <span class="tag">UI / UX</span>
+                    <span class="tag">Frontend Dev</span>
+                    <span class="tag">Figma</span>
+                </div>
+                <div class="hero-btns">
+                    <a href="#work" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-outline">Get in Touch</a>
+                </div>
+            </div>
+
+            <div class="hero-photo-wrap">
+                <div class="hero-photo-frame">
+                    <div class="photo-placeholder">
+                        <img src="Images/Laptop for my hero section.jpg" alt="Adekeye Maryam">
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <p>Projects Completed</p>
+                    <strong>10+</strong><br>
+                    <span>across mobile & web</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee-section">
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <div class="marquee-item"><img src="Images/pulsex.png"></div>
+                <div class="marquee-item"><img src="Images/womb3.png"></div>
+                <div class="marquee-item"><img src="Images/shaw.png"></div>
+                <div class="marquee-item"><img src="Images/pulex.png"></div>
+                <div class="marquee-item"><img src="Images/Rectangle.png"></div>
+                <div class="marquee-item"><img src="Images/test (3).png"></div>
+                <div class="marquee-item"><img src="Images/pulsex.png"></div>
+                <div class="marquee-item"><img src="Images/womb3.png"></div>
+                <div class="marquee-item"><img src="Images/shaw.png"></div>
+                <div class="marquee-item"><img src="Images/pulex.png"></div>
+                <div class="marquee-item"><img src="Images/Rectangle.png"></div>
+                <div class="marquee-item"><img src="Images/test (3).png"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work">
+        <div class="container">
+            <div class="work-header reveal">
+                <div class="section-label">My Work</div>
+                <h2 class="section-title">Selected <em>Projects</em></h2>
+                <p class="section-sub">A curated collection of product design and development work spanning health, education, fitness, and SaaS.</p>
+            </div>
+
+            <div class="projects-grid">
+                <a href="https://www.behance.net/gallery/247414749/WombCare-Maternal-Health-Monitoring-App" target="_blank" class="project-card featured reveal">
+                    <div class="project-img">
+                       <img src="Images/womb3.png">
+                        <div class="project-img-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Mobile App</span>
+                            <span class="project-tag">Health Tech</span>
+                            <span class="project-tag">UI/UX</span>
+                        </div>
+                        <h3 class="project-name">WombCare — Maternal Health Monitoring</h3>
+                        <p class="project-desc">A maternal health monitoring app designed to support expectant mothers through guided care, health tracking, and real-time monitoring throughout pregnancy.</p>
+                        <span class="project-link">View on Behance →</span>
+                    </div>
+                </a>
+
+                <a href="https://www.behance.net/gallery/249420907/Pawn-to-pro-Chess-Academy" target="_blank" class="project-card reveal reveal-delay-1">
+                    <div class="project-img">
+                       <img src="Images/Pawn to pro.png">
+                        <div class="project-img-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Web App</span>
+                            <span class="project-tag">Education</span>
+                            <span class="project-tag">UI/UX</span>
+                        </div>
+                        <h3 class="project-name">Pawn to Pro — Chess Academy</h3>
+                        <p class="project-desc">A modern chess learning platform for parents and children featuring guided learning, progress tracking, and personalized onboarding for each user type.</p>
+                        <span class="project-link">View on Behance →</span>
+                    </div>
+                </a>
+
+                <a href="https://www.behance.net/gallery/249018973/PulseX-Fitness-Mobile-App" target="_blank" class="project-card reveal reveal-delay-2">
+                    <div class="project-img">
+                        <img src="Images/man body.png">
+                        <div class="project-img-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Mobile App</span>
+                            <span class="project-tag">Fitness</span>
+                            <span class="project-tag">iOS</span>
+                        </div>
+                        <h3 class="project-name">PulseX — Fitness Mobile App</h3>
+                        <p class="project-desc">A fitness companion app with workout tracking, personalized plans, and progress analytics designed for iOS with a clean, energetic aesthetic.</p>
+                        <span class="project-link">View on Behance →</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LANDING PAGES -->
+    <section id="landing-pages">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-label">Landing Pages</div>
+                <h2 class="section-title">Designed in <em>Figma</em></h2>
+                <p class="section-sub">Landing pages I've designed from concept to high-fidelity, crafted in Figma with attention to detail, hierarchy and user experience.</p>
+            </div>
+        </div>
+
+        <div class="landing-marquee-wrapper">
+            <div class="landing-marquee-track">
+                <div class="landing-marquee-item">
+                    <img src="Images/Rectangle.png" alt="SupportPilot">
+                    <div class="landing-marquee-info"><span>SupportPilot — AI SaaS</span></div>
+                </div>
+                <div class="landing-marquee-item">
+                    <img src="Images/lume.png" alt="Lume">
+                    <div class="landing-marquee-info"><span>Luxury Skincare E-commerce</span></div>
+                </div>
+                <div class="landing-marquee-item">
+                    <img src="Images/Pawn to pro.png" alt="Chess Academy">
+                    <div class="landing-marquee-info"><span>Chess Academy</span></div>
+                </div>
+                <div class="landing-marquee-item">
+                    <img src="Images/Pet Store (2).png" alt="Pet Store">
+                    <div class="landing-marquee-info"><span>Pet Store</span></div>
+                </div>
+                <div class="landing-marquee-item">
+                    <img src="Images/Rectangle.png" alt="SupportPilot">
+                    <div class="landing-marquee-info"><span>SupportPilot — AI SaaS</span></div>
+                </div>
+                <div class="landing-marquee-item">
+                    <img src="Images/lume.png" alt="Lume">
+                    <div class="landing-marquee-info"><span>Luxury Skincare E-commerce</span></div>
+                </div>
+                <div class="landing-marquee-item">
+                    <img src="Images/Pawn to pro.png" alt="Chess Academy">
+                    <div class="landing-marquee-info"><span>Chess Academy</span></div>
+                </div>
+                <div class="landing-marquee-item">
+                    <img src="Images/Pet Store (2).png" alt="Pet Store">
+                    <div class="landing-marquee-info"><span>Pet Store</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE DESIGNS -->
+    <section id="live-design">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-label">Live Designs</div>
+                <h2 class="section-title">Live on the <em>Web</em></h2>
+                <p class="section-sub">Real projects deployed and live. You can visit them right now.</p>
+            </div>
+
+            <div class="live-grid reveal">
+               <div class="live-card">
+                <div class="live-img-frame">
+                    <img src="Images/SP.png" alt="SupportPilot Preview">
+                </div>
+                <div class="live-card-info">
+                    <div>
+                        <h3 class="live-card-title">SupportPilot</h3>
+                        <p class="live-card-desc">AI-powered customer support SaaS, designed and built from scratch.</p>
+                    </div>
+                    <a href=" https://maryam-sys-net.github.io/black-supportpilot/" target="_blank" class="btn-primary">View Live Site →</a>
+                </div>
+              </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <div class="about-inner">
+                <div class="about-text reveal">
+                    <div class="section-label">About Me</div>
+                    <h2 class="section-title">Designer who <em>builds</em></h2>
+
+                    <div class="about-photo-wrap">
+                        <div class="about-photo-frame">
+                            <img src="Images/Mypic.png" alt="Adekeye Maryam">
+                        </div>
+                    </div>
+
+                    <p>Hi, I'm Maryam, a product designer and frontend developer based in Nigeria. I sit at the intersection of design and code, which means I can take a product from wireframe to deployed website without losing the design quality along the way.
+                    I care deeply about user experience, clean interfaces and building things that actually work. Whether it's a mobile app, a SaaS landing page or a full product, I bring both creative and technical thinking to every project.
+                    When I'm not designing or building, I'm sharpening my skills and working on projects that push me to grow. I'm currently available for freelance projects.</p>
+                </div>
+
+              <div class="skills-section reveal reveal-delay-2">
+            <p class="skills-title">Skills & Tools</p>
+
+            <div class="skills-group">
+                <p class="skills-group-label">Design</p>
+                <div class="skills-tags">
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">UI Design</span>
+                    <span class="skill-tag">UX Research</span>
+                    <span class="skill-tag">Prototyping</span>
+                    <span class="skill-tag">Wireframing</span>
+                    <span class="skill-tag">Design Systems</span>
+                </div>
+            </div>
+
+            <div class="skills-group">
+                <p class="skills-group-label">Development</p>
+                <div class="skills-tags">
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Responsive Design</span>
+                    <span class="skill-tag">Vercel</span>
+                </div>
+            </div>
+
+            <div class="skills-group">
+                <p class="skills-group-label">Currently Learning</p>
+                <div class="skills-tags">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Node.js</span>
+                </div>
+            </div>
+
+            <a href="#contact" class="btn-primary">Let's Work Together</a>
+        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-inner reveal">
+                <div class="section-label">Contact</div>
+                <h2 class="section-title">Let's build something <em>great</em></h2>
+                <p>Have a project in mind? I'd love to hear about it. Whether it's a product to design, a site to build or just a conversation, my inbox is always open.</p>
+               <a href="mailto:adekeyeomotolani@gmail.com" class="contact-email">adekeyeomotolani@gmail.com</a>
+                <div class="socials">
+                    <a href="https://www.behance.net/adekeyemaryam" target="_blank" class="social-link" aria-label="Behance">
+                        <svg viewBox="0 0 24 24"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 1.202.791 1.86 1.81 1.86.61 0 1.196-.37 1.38-.86l2.566.03zM15.998 13h3.884c-.07-1.08-.632-1.791-1.842-1.791-1.21 0-1.908.711-2.042 1.791zM10.516 7.5c0 .936-.548 1.519-1.558 1.519H6.5V6h2.287c.972 0 1.729.437 1.729 1.5zm-.024 4.502c0 1.05-.671 1.747-1.74 1.747H6.5v-3.5h2.347c1.071 0 1.645.682 1.645 1.753zM4 4.5H0v15h7.842C10.96 19.5 13 17.962 13 15.5c0-1.667-.969-3.001-2.547-3.501C11.547 11.5 12 10.333 12 9c0-2.5-1.75-4.5-4.842-4.5H4z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/maryam-adekeye-a7724a37b/" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="https://x.com/Rya_UIUX" target="_blank" class="social-link" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L2.25 2.25h6.865l4.26 5.632L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Adekeye Maryam. All rights reserved.</p>
+        <a href="#work">Back to top ↑</a>
+    </footer>
+
+    <script>
+        function openMobileNav() {
+            const nav = document.getElementById('mobileNav');
+            nav.classList.add('open');
+            const spans = document.querySelectorAll('.menu-btn span');
+            spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+            spans[1].style.opacity = '0';
+            spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+        }
+
+        function closeMobileNav() {
+            document.getElementById('mobileNav').classList.remove('open');
+            const spans = document.querySelectorAll('.menu-btn span');
+            spans[0].style.transform = '';
+            spans[1].style.opacity = '';
+            spans[2].style.transform = '';
+        }
+
+        const reveals = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        reveals.forEach(el => observer.observe(el));
+
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 60) {
+                nav.style.background = 'rgba(8, 8, 16, 0.95)';
+            } else {
+                nav.style.background = 'rgba(8, 8, 16, 0.7)';
+            }
+        });
+    </script>
+
+</body>
+</html>
